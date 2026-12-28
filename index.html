@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>HVHLAND — Downloads</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090b12;
+      --panel: rgba(18, 22, 35, .78);
+      --line: rgba(153, 170, 255, .13);
+      --muted: #929ab4;
+      --text: #f4f6ff;
+      --accent: #9b7bff;
+      --cyan: #54d9ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      background:
+        radial-gradient(ellipse at 15% 0%, rgba(116, 75, 255, .22), transparent 38rem),
+        radial-gradient(ellipse at 90% 30%, rgba(35, 185, 255, .12), transparent 32rem),
+        var(--bg);
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .16;
+      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, black, transparent 85%);
+    }
+    .wrap { width: min(1050px, calc(100% - 36px)); margin: auto; position: relative; }
+    header { display:flex; align-items:center; justify-content:space-between; padding: 27px 0; }
+    .brand { display:flex; align-items:center; gap:11px; font-weight:900; letter-spacing:.12em; }
+    .mark {
+      width:34px; height:34px; display:grid; place-items:center; border-radius:11px;
+      color:#fff; background:linear-gradient(135deg,var(--accent),#4c9dff);
+      box-shadow:0 0 28px rgba(135,104,255,.42); font-size:17px;
+    }
+    .top-tag { color:#b6bdd5; font-size:12px; border:1px solid var(--line); padding:8px 12px; border-radius:99px; background:rgba(255,255,255,.025); }
+    .hero { padding: 70px 0 44px; text-align:center; }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; font-size:11px; letter-spacing:.28em; font-weight:800; }
+    h1 { margin:16px 0 12px; font-size:clamp(42px,8vw,76px); line-height:1; letter-spacing:-.065em; }
+    h1 span { background:linear-gradient(90deg,#fff 15%,#bca9ff 55%,#5edfff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .sub { max-width:540px; margin:0 auto; color:var(--muted); line-height:1.7; font-size:15px; }
+    .glow-line { width:120px; height:2px; margin:27px auto 0; background:linear-gradient(90deg,transparent,var(--accent),var(--cyan),transparent); box-shadow:0 0 18px var(--accent); }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:15px; margin:22px 0 17px; }
+    .section-head h2 { margin:0; font-size:19px; letter-spacing:-.02em; }
+    .count { color:var(--muted); font-size:12px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; padding-bottom:70px; }
+    .item {
+      display:flex; align-items:center; gap:14px; padding:17px;
+      border:1px solid var(--line); border-radius:17px; background:var(--panel);
+      backdrop-filter: blur(12px); transition:transform .2s,border-color .2s,background .2s;
+    }
+    .item:hover { transform:translateY(-3px); border-color:rgba(155,123,255,.48); background:rgba(27,30,49,.92); }
+    .file-icon {
+      flex:0 0 43px; height:43px; border-radius:13px; display:grid; place-items:center;
+      color:#d5caff; background:linear-gradient(145deg,rgba(155,123,255,.2),rgba(84,217,255,.08));
+      border:1px solid rgba(155,123,255,.2);
+    }
+    .info { min-width:0; flex:1; }
+    .name { font-weight:750; font-size:14px; overflow-wrap:anywhere; }
+    .meta { margin-top:5px; color:var(--muted); font-size:11px; }
+    .download {
+      flex:0 0 auto; text-decoration:none; color:#fff; font-weight:750; font-size:12px;
+      padding:10px 13px; border-radius:10px;
+      background:linear-gradient(120deg,#8062e9,#4a9ee9);
+      box-shadow:0 5px 18px rgba(100,105,255,.18); transition:filter .2s,transform .2s;
+    }
+    .download:hover { filter:brightness(1.15); transform:translateY(-1px); }
+    footer { border-top:1px solid var(--line); padding:20px 0 30px; color:#727b98; font-size:11px; text-align:center; }
+    @media (max-width:650px) {
+      .hero { padding:52px 0 34px; }
+      .grid { grid-template-columns:1fr; }
+      .top-tag { display:none; }
+      .item { padding:14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><div class="mark">H</div> HVHLAND</div>
+      <div class="top-tag">DOWNLOAD CENTER&nbsp; · &nbsp;JAR FILES</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">✦ official file hub ✦</div>
+        <h1><span>HVHLAND</span></h1>
+        <p class="sub">Choose a file from the list and download it with one click. All available files in one place.</p>
+        <div class="glow-line"></div>
+      </section>
+
+      <section aria-label="Pliki do pobrania">
+        <div class="section-head">
+          <h2>Available Downloads</h2>
+          <div class="count">8 PLIKÓW · JAR</div>
+        </div>
+        <div class="grid">
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">donestk.jar</div><div class="meta">Java Archive · 20 552 KB</div></div>
+            <a class="download" href="./donestk.jar" download>Download ↓</a>
+          </article>
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">grimclient.jar</div><div class="meta">Java Archive · 65 KB</div></div>
+            <a class="download" href="./grimclient.jar" download>Download ↓</a>
+          </article>
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">larp-client-2.4.6.jar</div><div class="meta">Java Archive · 19 413 KB</div></div>
+            <a class="download" href="./larp-client-2.4.6.jar" download>Download ↓</a>
+          </article>
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">sub5larpclient.jar</div><div class="meta">Java Archive · 14 790 KB</div></div>
+            <a class="download" href="./sub5larpclient.jar" download>Download ↓</a>
+          </article>
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">venturas.jar</div><div class="meta">Java Archive · 15 750 KB</div></div>
+            <a class="download" href="./venturas.jar" download>Download ↓</a>
+          </article>
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">anubis.jar</div><div class="meta">Java Archive · 17 734 KB</div></div>
+            <a class="download" href="./anubis.jar" download>Download ↓</a>
+          </article>
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">nursultan.jar</div><div class="meta">Java Archive · 20 551 KB</div></div>
+            <a class="download" href="./nursultan.jar" download>Download ↓</a>
+          </article>
+          <article class="item">
+            <div class="file-icon">☕</div>
+            <div class="info"><div class="name">prestigeclient.jar</div><div class="meta">Java Archive · 15 366 KB</div></div>
+            <a class="download" href="./prestigeclient.jar" download>Download ↓</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>HVHLAND · DOWNLOAD CENTER</footer>
+  </div>
+</body>
+</html>
